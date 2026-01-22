@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NHC: National House of Chiefs</title>
+    <meta name="description" content="NHC: National House of Chiefs — Tradition, Unity, and Progress." />
+    <style>
+      :root {
+        --gold: #caa227;
+        --green: #1f6f43;
+        --red: #c43b2f;
+        --ink: #1d1f23;
+        --paper: #f7f4ee;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Georgia", "Times New Roman", serif;
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.6;
+      }
+      .topbar {
+        background: linear-gradient(90deg, var(--green), var(--gold), var(--red));
+        color: #fff;
+        padding: 10px 16px;
+        text-align: center;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+      }
+      header {
+        background: #fff;
+        padding: 20px 16px;
+        border-bottom: 1px solid #e5e1d7;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+      .nav {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 700;
+        font-size: 20px;
+        color: var(--green);
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+      }
+      .logo {
+        width: 48px;
+        height: 48px;
+        border-radius: 6px;
+        border: 2px solid var(--green);
+        background: #fff;
+        object-fit: cover;
+      }
+      .nav a {
+        margin-left: auto;
+        text-decoration: none;
+        color: var(--green);
+        border: 1px solid var(--green);
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-weight: 600;
+      }
+      .nav a:hover { background: var(--green); color: #fff; }
+      .hero {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 60px 16px 30px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 28px;
+      }
+      .hero h1 {
+        margin: 0 0 10px;
+        font-size: 38px;
+      }
+      .hero p { margin: 0 0 18px; }
+      .cta {
+        display: inline-block;
+        background: var(--gold);
+        color: #000;
+        padding: 12px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid #e5e1d7;
+        border-radius: 10px;
+        padding: 18px;
+      }
+      .hero-image {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid #e5e1d7;
+        margin-top: 10px;
+      }
+      .section {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 30px 16px;
+      }
+      .cards {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #e5e1d7;
+        border-radius: 10px;
+        padding: 16px;
+      }
+      .gallery {
+        display: grid;
+        gap: 12px;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      }
+      .gallery img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+        border: 1px solid #e5e1d7;
+        background: #fff;
+      }
+      footer {
+        margin-top: 20px;
+        padding: 24px 16px;
+        text-align: center;
+        border-top: 1px solid #e5e1d7;
+        color: #555;
+        font-size: 14px;
+      }
+      @media (max-width: 800px) {
+        .hero { grid-template-columns: 1fr; }
+        .nav { flex-direction: column; align-items: flex-start; }
+        .nav a { margin-left: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">Tradition • Unity • Progress</div>
+    <header>
+      <div class="nav">
+        <div class="brand">
+          <img class="logo" src="images.jpeg" alt="NHC: National House of Chiefs logo" />
+          NHC: National House of Chiefs
+        </div>
+        <a href="https://nhc.chiefsmanager.com/" target="_blank" rel="noopener">Admin Login</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>NHC: National House of Chiefs</h1>
+          <p>
+            The National House of Chiefs safeguards our customs, supports our
+            chiefs and traditional councils, and promotes unity across all
+            communities.
+          </p>
+          <a class="cta" href="https://nhc.chiefsmanager.com/" target="_blank" rel="noopener">
+            Go to Admin Dashboard
+          </a>
+        </div>
+        <div class="panel">
+          <h3>Message from the Council</h3>
+          <p>
+            We honor our ancestors by strengthening our institutions today.
+            Together, we uphold tradition while building opportunities for the
+            next generation.
+          </p>
+          <p><strong>Office Hours:</strong> Mon–Fri, 8:00am–5:00pm</p>
+          <img
+            class="hero-image"
+            src="download.jpeg"
+            alt="Traditional council gathering"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>About the Council</h2>
+        <p>
+          The National House of Chiefs coordinates regional houses of chiefs,
+          oversees customary governance, and promotes peace, culture, and
+          community development.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Our Priorities</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Cultural Preservation</h3>
+            <p>Protecting traditions, festivals, and sacred heritage sites.</p>
+          </div>
+          <div class="card">
+            <h3>Customary Mediation</h3>
+            <p>Supporting conflict resolution through traditional systems.</p>
+          </div>
+          <div class="card">
+            <h3>Community Development</h3>
+            <p>Partnering to deliver education, health, and youth initiatives.</p>
+          </div>
+          <div class="card">
+            <h3>Leadership Support</h3>
+            <p>Strengthening the capacity of chiefs and councils.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Heritage Gallery</h2>
+        <div class="gallery">
+          <img
+            src="images.jpeg"
+            alt="Cultural regalia and ceremony"
+            loading="lazy"
+          />
+          <img
+            src="download%20(1).jpeg"
+            alt="Traditional drumming and celebration"
+            loading="lazy"
+          />
+          <img
+            src="download.jpeg"
+            alt="Community gathering and heritage"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 NHC Traditional Council • All Rights Reserved
+    </footer>
+  </body>
+</html>
